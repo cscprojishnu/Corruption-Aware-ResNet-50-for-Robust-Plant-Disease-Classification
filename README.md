@@ -1,6 +1,6 @@
 # Corruption-Aware ResNet-50 for Robust Plant Disease Classification
 
-> **An early-stage independent research project developed during the 2nd semester of my B.Tech.**
+> **An early-stage independent research project developed during the 2nd semester of my B.Tech. Not worth Publication.**
 
 ## About This Project
 
